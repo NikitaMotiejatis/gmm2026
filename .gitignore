@@ -1,3 +1,8 @@
 Labs/Datasets/*
 Labs/venv/*
 Pratybos/*
+Labs/vehicle_classifier.pth
+Labs/test_copy.ipynb
+statistics_bad.png
+GMM_LAB_1_continued.ipynb
+confusion_bad.png
